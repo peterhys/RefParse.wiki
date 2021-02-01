@@ -11,7 +11,7 @@ For parsing reference in command-line, there are two arguments:
 
 Use the flag `-d/--debug` to enter the debug mode (shows all the debug level logs).
 
-![RefParse command-line interface](images/ref_parse_cli.png)
+![RefParse command-line interface](images/refparse_cli.png)
 
 ## GUI
 
