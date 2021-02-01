@@ -1,5 +1,3 @@
-# RefParse UI
-
 RefParse provides both command-line and graphical interface.
 
 ## CLI

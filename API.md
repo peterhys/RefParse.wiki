@@ -1,5 +1,3 @@
-# RefParse API
-
 The RefParse package provides a unified API (crossref REST and arXiv) to allow custom citation templates. The following shows the supplied values, with all values defaults to empty string if not available. Not all metadata are included (expect to adopt more in the future if necessary).
 
 ## API description
