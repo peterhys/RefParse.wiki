@@ -14,6 +14,6 @@ Template2: |
 ```
 represents two formats, Template1 and Template2, with first template only showing the title of the article, and second showing the url and title of the article in separate lines. RefParse does not check the validity of the Cheetah3 template, please proceed with caution.
 
-[[RefParse API|API]]
+[[RefParse API|API]]. 
 [Yaml documentation](https://docs.ansible.com/ansible/latest/reference_appendices/YAMLSyntax.html)  
 [Cheetah3 documentation](https://cheetahtemplate.org/users_guide/index.html)
