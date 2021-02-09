@@ -12,6 +12,13 @@ Template2: |
 ```
 represents two formats, Template1 and Template2, with first template only showing the title of the article, and second showing the url and title of the article in separate lines. RefParse does not check the validity of the Cheetah3 template, please proceed with caution.
 
-[[RefParse API|API]]. 
-[Yaml documentation](https://docs.ansible.com/ansible/latest/reference_appendices/YAMLSyntax.html)  
+RefParse supports selected filters. Access the filters in template, use `$FN.` The available filters are (as of version 0.1.1):
+- Python standard: `list` and `map` - `$FN.list()` and `$FN.map()`
+- Change string to [titlecase](https://github.com/ppannuto/python-titlecase): `titlecase.titlecase` function - `$FN.titlecase()`
+- Convert unicode to latex [pylatexenc](https://github.com/phfaist/pylatexenc): `pylatexenc.latexencode.unicode_to_latex` function - `$FN.unicode_to_latex()`
+- Get month name/abbreviation from month string (’0’ - ‘12' or empty): modified `calendar.month_name` and `calendar.month_abbr` - `$FN.month_name()` and `$FN.month_abbr()`
+
+
+[[RefParse API|API]]   
+[Yaml documentation](https://docs.ansible.com/ansible/latest/reference_appendices/YAMLSyntax.html)   
 [Cheetah3 documentation](https://cheetahtemplate.org/users_guide/index.html)
